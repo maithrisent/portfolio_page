@@ -4,13 +4,14 @@
     box-sizing: border-box;
 }
 :root{
-    --base-color: white;
     --text-color1: #000;
     --text-color2: #666;
     --text-color3: #EBEBEB ;
     --shadow-color: rgba(0, 0, 0, 0.15);
     --btn-hover-color: #333;
+    --base-color: #f8f9fa;
     --surface-color: #ffffff;
+    --shadow-color: rgba(0, 0, 0, 0.10);
     --theme-color: #E6E6E6;
 }
 .dark-mode {
@@ -222,4 +223,77 @@ nav a:hover{
 
 .gap {
     padding-bottom: 5px;
+}
+
+.project-heading {
+    text-align: center;
+    margin: 30px 0;
+}
+
+.project-carousel {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+.project-container {
+    display: flex;
+    gap: 20px;
+    overflow: hidden;
+    width: 900px;
+    scroll-behavior: smooth;
+}
+
+.project-card {
+    min-width: 300px;
+    padding: 15px;
+    border-radius: 8px;
+    background: var(--surface-color);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.12);
+
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.project-card p {
+    color: var(--text-color2);
+    line-height: 1.6;
+}
+
+.project-card span {
+    color: var(--text-color2);
+    font-size: 0.85rem;
+}
+
+.project-card a {
+    color: var(--text-color1);
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.arrow {
+    width: 40px;
+    height: 40px;
+    min-width: 40px;
+    max-width: 40px;
+    min-height: 40px;
+    max-height: 40px;
+
+    padding: 0;
+    border: none;
+    border-radius: 50%;
+
+    flex: 0 0 40px;
+    aspect-ratio: 1 / 1;
+
+    display: grid;
+    place-items: center;
+
+    background: var(--text-color1);
+    color: var(--base-color);
+    cursor: pointer;
 }
